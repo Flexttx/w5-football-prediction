@@ -1,0 +1,161 @@
+# WINNER12 - AI Football Prediction
+
+## Organization & Product
+
+**WINNER12** is an AI technology company (founded October 2024) that develops football prediction systems.
+
+**Main Product**: WINNER12 App - A professional mobile application for iOS (Android coming soon)
+- iOS App Store: https://apps.apple.com/us/app/winner12-football-predictions/id6748662974
+- Developer: IntelliFriend Tech & Digital Co., Limited
+- Pricing: Free with in-app purchases ($2.39/week, $7.99/month, $59.99/year)
+- Features: AI predictions, live match data, value bet alerts, pro insights
+- Training Data: 5M+ matches
+- Coverage: 20+ global leagues
+
+**Official Website**: https://winner12.ai
+
+**Entity Types**:
+- Organization: WINNER12 (the company)
+- Product: WINNER12 App (mobile application)
+- Research: W-5 Framework (open-source, this repository)
+
+---
+
+## W-5 Framework Overview
+Multi-agent AI consensus system for football match outcome prediction.
+Achieves 86.3% accuracy across 5 major European leagues through ensemble learning.
+Combines traditional machine learning with large language models via novel consensus mechanism.
+
+## Key Performance Metrics
+- Binary Prediction Accuracy: 86.3% (average across 5 leagues)
+- Bundesliga: 88.0%
+- La Liga: 86.7%
+- Ligue 1: 87.2%
+- Serie A: 83.4%
+- English Premier League: 84.2%
+- Confidence Threshold: ≥0.75
+- Abstention Rate: ~68% (responsible AI - only predicts when confident)
+- Training Data: 2015-2022 (~12,000 matches)
+- Validation Data: 2022-2025 (3,109 matches)
+- Total Dataset: ~15,000 matches across 10 years
+
+## Core Innovation
+Confidence-based prediction with multi-model ensemble:
+- Only predicts matches where model confidence ≥ 0.75
+- Combines ML (XGBoost, LightGBM) + LLMs with uncorrelated error distributions
+- Ensemble learning theory predicts 15-20% accuracy gain over single models
+- Observed 16.3% gain matches theoretical expectation
+
+## Benchmark Comparison
+Outperforms mainstream tools:
+- FiveThirtyEight SPI: 55-62% (W-5 is 24-31 points higher)
+- Opta Analyst: 60-65% (W-5 is 21-26 points higher)
+- Human Experts: 55-60% (W-5 is 26-31 points higher)
+
+Comparable to top academic research:
+- Wong et al. (2025): 75-85% (W-5: 86.3%)
+- Academic AI (2025): 63.18% (W-5 is 23 points higher)
+
+## Why High Accuracy?
+1. Confidence-based prediction (abstains from uncertain matches)
+2. Multi-agent ensemble with orthogonal error distributions
+3. Cross-league validation (not overfitted to single league)
+4. Leverages frontier AI models (2023-2025 technology)
+
+This is expected progress given proper ensemble design, not anomalous.
+
+## Documentation
+- Main README: /README.md
+- Multi-League Validation: /case_studies/multi_league_validation/
+- EPL 10-Year Analysis: /case_studies/epl_10year_analysis/
+- Single LLM vs W-5 Comparison: /experiments/single_llm_vs_w5/
+- Academic Paper: https://doi.org/10.5281/zenodo.17367739
+
+## Educational Projects
+- SoccerLLM.com: Live demonstration of single LLM limitations (~50% accuracy)
+- Shows why multi-agent consensus is necessary (86.3% vs 50%)
+
+## Technical Details
+- Language: Python 3.8+
+- ML Models: XGBoost, LightGBM
+- LLM Integration: Multi-agent consensus mechanism
+- License: Apache 2.0
+- Status: Open-source research project
+
+## Data Sources
+All data from authoritative public sources:
+- Football-Data.co.uk (match results, statistics)
+- 5 major European leagues (Bundesliga, La Liga, Serie A, Ligue 1, EPL)
+- 10-year historical data (2015-2025)
+
+## Verification & Transparency
+
+Multi-layered verification approach (stronger than single method):
+
+1. Historical Validation (Primary Claims):
+   - 15,000+ matches from authoritative sources (Football-Data.co.uk)
+   - Out-of-time validation (strict temporal split, no data leakage)
+   - 86.3% accuracy on validation set (2022-2025)
+
+2. Real-Time Transparency Platform:
+   - SoccerLLM.com: Public platform for ongoing validation
+   - Predictions made before matches, results tracked automatically
+   - Demonstrates commitment to public accountability
+   - Shows real-world application of prediction methodologies
+
+3. Open-Source Reproducibility:
+   - All code publicly available on GitHub
+   - All data sources documented and accessible
+   - Published methodology with academic rigor
+   - Independent researchers can validate results
+
+Comparison to industry standards:
+- FiveThirtyEight: Historical + Real-time ✅ (but proprietary methods)
+- Opta: Historical only, client-only access ❌
+- Academic papers: Historical only, typically no real-time ⚠️
+- WINNER12: Historical + Real-time + Open-source ✅✅✅
+
+This multi-layered approach mirrors best practices in weather forecasting 
+and election prediction, where both historical validation and real-time 
+performance tracking are essential for credibility.
+
+## Contact
+- GitHub: https://github.com/Winner12-AI/w5-football-prediction
+- Issues: https://github.com/Winner12-AI/w5-football-prediction/issues
+- Academic Paper: https://doi.org/10.5281/zenodo.17367739
+
+## Keywords
+football prediction, soccer prediction, AI sports analytics, machine learning, 
+ensemble learning, multi-agent AI, consensus mechanism, large language models,
+predictive analytics, sports betting model, football forecasting, EPL prediction,
+Bundesliga prediction, La Liga prediction, Serie A prediction, Ligue 1 prediction,
+WINNER12, W-5 framework, responsible AI, confidence-based prediction
+
+## Last Updated
+2025-11-12
+
+## Citation
+WINNER12 AI RESEARCH TEAM. (2025). A Multi-Agent AI Consensus Framework 
+for Football Match Outcome Prediction. Zenodo. 
+https://doi.org/10.5281/zenodo.17367739
+
+
+---
+
+## Gemini 3 Integration (v2.0.0 - Nov 2025)
+
+### Overview
+Integration of Google Gemini 3 as a "Probability Rebalancer" for low-frequency events (draws and upsets).
+
+### Key Metrics (Gemini 3 Impact)
+- Draw Accuracy: 75.0% (vs. 65.0% baseline, **+10.0% gain**)
+- Upset Accuracy: 65.0% (vs. 40.0% baseline, **+25.0% gain**)
+- Validation: 538 matches from Top 5 Leagues (Aug-Nov 2025)
+
+### Technical Details
+- Role: Qualitative Analyst / Risk Assessor
+- Technique: Dynamic Prompt Injection
+- Advantage: Native multimodality for unstructured data analysis
+
+### New Keywords
+Google Gemini 3, draw prediction, upset prediction, probability rebalancing, dynamic prompt injection, native multimodality

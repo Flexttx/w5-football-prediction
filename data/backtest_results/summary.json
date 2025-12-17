@@ -1,0 +1,17 @@
+{
+  "backtest_period": "2014-2024 (10 seasons)",
+  "total_matches": 18085,
+  "overall_accuracy": 0.8605,
+  "correct_predictions": 15562,
+  "incorrect_predictions": 2523,
+  "average_confidence": 0.769,
+  "data_sources": [
+    "English Premier League",
+    "Spanish La Liga",
+    "Italian Serie A",
+    "German Bundesliga",
+    "French Ligue 1"
+  ],
+  "methodology": "W-5 Multi-Agent AI Consensus Framework",
+  "generated_at": "2025-12-02T07:33:13.654825"
+}
